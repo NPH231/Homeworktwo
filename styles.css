@@ -1,0 +1,91 @@
+/* Skip link */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: yellow;
+    padding: 8px;
+}
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #003366;
+    padding: 1rem;
+}
+
+/* Nav styling */
+nav {
+    background-color: #005599;
+    display: inline-block; /* requirement */
+    width: 80%;            /* requirement */
+}
+
+/* Comment out li styling
+li {
+    display: inline-block;
+    width: 25%;
+}
+*/
+
+/* Only images INSIDE nav */
+nav img {
+    width: 10%;   /* requirement */
+}
+
+/* Main */
+main {
+    background-color: #f3f3f3;
+    font-size: 18px; /* requirement */
+    padding: 1rem;
+}
+
+/* Footer */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* H1 */
+h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    color: #222;
+}
+
+/* p */
+p {
+    line-height: 1.6;
+}
+
+/* GRID CLASS REQUIREMENTS */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;    /* adjust to match screenshot */
+    align-items: start;         /* adjust */
+    row-gap: 20px;              /* adjust */
+}
+
+/* Images ONLY inside grid */
+.grid img {
+    width: 100%;   /* important requirement */
+}
+
+/* FLEX CLASS REQUIREMENTS */
+.flex {
+    display: flex;
+    flex-wrap: wrap;            /* requirement */
+    justify-content: space-between; /* adjust to match screenshot */
+}
